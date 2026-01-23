@@ -20,7 +20,7 @@ classifiers = [
 dependencies = [
   "flufl-lock~=7.1.1",
   "mlde-utils==0.2.0",
-  "mlflow~=3.6",
+  #"mlflow~=3.6",
   "tqdm~=4.67",
   "torchinfo>=1.8.0,<2",
 ]
